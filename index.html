@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Password Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🔐 Password Generator</h1>
+        <p class="subtitle">
+            Generate strong and secure passwords
+        </p>
+
+        <!-- Password Display -->
+        <div class="password-box">
+
+            <input
+                type="text"
+                id="password"
+                placeholder="Your password will appear here"
+                readonly
+            >
+
+            <button id="copyBtn">
+                📋
+            </button>
+
+        </div>
+
+
+        <!-- Password Length -->
+        <div class="setting">
+
+            <label>
+                Password Length
+            </label>
+
+            <div class="length-box">
+
+                <input
+                    type="range"
+                    id="length"
+                    min="4"
+                    max="30"
+                    value="12"
+                >
+
+                <span id="lengthValue">
+                    12
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- Options -->
+
+        <div class="option">
+
+            <label>
+                <input
+                    type="checkbox"
+                    id="uppercase"
+                    checked
+                >
+
+                Include Uppercase
+            </label>
+
+        </div>
+
+
+        <div class="option">
+
+            <label>
+                <input
+                    type="checkbox"
+                    id="lowercase"
+                    checked
+                >
+
+                Include Lowercase
+            </label>
+
+        </div>
+
+
+        <div class="option">
+
+            <label>
+                <input
+                    type="checkbox"
+                    id="numbers"
+                    checked
+                >
+
+                Include Numbers
+            </label>
+
+        </div>
+
+
+        <div class="option">
+
+            <label>
+                <input
+                    type="checkbox"
+                    id="symbols"
+                    checked
+                >
+
+                Include Special Characters
+            </label>
+
+        </div>
+
+
+        <!-- Strength -->
+
+        <div class="strength">
+
+            <span>Password Strength</span>
+
+            <div class="strength-bar">
+
+                <div id="strengthBar"></div>
+
+            </div>
+
+            <p id="strengthText">
+                Strong
+            </p>
+
+        </div>
+
+
+        <!-- Generate Button -->
+
+        <button id="generateBtn">
+            Generate Password
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
